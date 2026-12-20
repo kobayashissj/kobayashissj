@@ -39,12 +39,16 @@ Desenvolvo **sistemas escaláveis, resilientes e seguros**, com atenção ao que
 
 ---
 
-### 🚀 Projetos em destaque
+### 🚧 Em construção
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**nome-do-projeto**](https://github.com/kobayashissj/nome-do-projeto) | API REST com autenticação JWT e controle de acesso por papéis | Java · Spring · PostgreSQL |
-| [**outro-projeto**](https://github.com/kobayashissj/outro-projeto) | Laboratório de rede segmentada com VLANs e firewall | Cisco · Linux |
+Formado em **Desenvolvimento de Sistemas (ETEC)**, hoje estou construindo meu portfólio seguindo esta trilha:
+
+- [ ] **API REST com Spring Boot + PostgreSQL**: CRUD completo, validação e testes
+- [ ] **Autenticação e autorização**: Spring Security, JWT, papéis e rate limiting
+- [ ] **Deploy seguro**: Docker, Nginx com HTTPS e CI/CD com GitHub Actions
+- [ ] **Laboratório de redes**: VLANs, roteamento e ACLs documentados
+
+> Os projetos aparecerão aqui conforme forem concluídos.
 
 ---
 
